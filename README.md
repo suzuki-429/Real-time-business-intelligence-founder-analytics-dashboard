@@ -23,7 +23,7 @@ Screenshots / Quick demo
 
 Quick start (fastest path)
 1. Clone:
-   git clone https://github.com/VISHALLkandharee/Saas-Pulse-.git && cd Saas-Pulse-
+   git clone https://github.com/suzuki-429/Real-time-business-intelligence-founder-analytics-dashboard.git && cd Real-time-business-intelligence-founder-analytics-dashboard
 2. Backend (dev):
    cd backend
    npm install
