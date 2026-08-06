@@ -1,7 +1,4 @@
-# SaaS Pulse — Real‑Time Business Intelligence Engine
-
-Live demo: https://saas-pulse-liart.vercel.app/
-Contact: vishall.kandharee@gmail.com
+# SaaS Real-time-business-intelligence-founder-analytics-dashboard
 
 One-line summary
 A production-ready event-driven app that ingests business events and provides real-time MRR, churn, usage signals, and founder alerts through a dashboard and ingestion API.
@@ -120,10 +117,5 @@ Contributing
 2. Create branch: git checkout -b feature/your-feature
 3. Run tests and linters
 4. Open a PR describing the change
-
-Contact & support
-- Live demo: https://saas-pulse-liart.vercel.app/
-- Email: vishall.kandharee@gmail.com
-- Issues: https://github.com/VISHALLkandharee/Saas-Pulse-/issues
 
 Last updated: 2026-06-16
